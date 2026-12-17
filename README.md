@@ -1,6 +1,6 @@
-# JalanJava ⚡🚗
+# JalanJava
 
-An AI trip assistant for EV drivers in Java, Indonesia. Not just a route planner: it plans the trip around your car and battery, then keeps adapting when things go wrong.
+An AI trip assistant for EV drivers in Java, Indonesia. Not just a route planner: it plans the trip around your vehicle and battery, then keeps adapting if unexpected activities happen during your journey
 
 [![Route planning and AI analysis](https://github.com/user-attachments/assets/84bf8463-6816-409a-834f-c8c56c2b11bc)](https://github.com/mauratobing/JalanJava/releases/tag/v1.0.0)
 ▶ [Watch the demo video](https://github.com/mauratobing/JalanJava/releases/tag/v1.0.0)
